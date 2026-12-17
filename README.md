@@ -1,37 +1,24 @@
-# Hi, I'm Fawaz Fadel
+![Fawaz Fadel — Software Developer. Each gold dot represents one of the 1,000 pages in my search index.](./index.svg)
 
-I'm a final-year Computer Science student at Carleton University specializing in cybersecurity.
+I build backend services and search tools in Ottawa, Canada. I graduated from Carleton University with a Bachelor of Computer Science (Honours) in the Cybersecurity Stream.
 
-## Interests
-- Software Development
-- Cybersecurity
-- Full Stack Development
-- Backend Systems
+## Indexing 1,000 pages
 
-## Tech Stack
-- C++
-- Python
-- JavaScript
-- SQL
-- Qt
-- React
-- Node.js
+Each dot above represents a page I indexed. I built a **Node.js** crawler, stored the pages in **MongoDB** and combined **TF-IDF** with **PageRank** to rank results.
 
-## Selected Projects
-- **Insulin Pump Simulator (Qt/C++)**  
-  Desktop application simulating insulin pump behavior, including dose entry, alarms, safety lockouts, and status monitoring. I worked on GUI design, logic modeling, and testing scenarios.
+[How I found the missing pages →](./search.md)
 
-- **Pac-Man Reinforcement Learning Agents**  
-  Team project building a partially observable Pac-Man environment with multiple RL agents. I focused on agent implementation, logging, metrics, and performance analysis.
+## Other work
 
-- **Web Crawler / Search Project**  
-  Built a crawler and backend logic to fetch, parse, and process web content, with search functionality for querying results.
+**Clinic booking API** · `TypeScript` `Cloudflare Workers` `PostgreSQL`  
+I connected a mobile booking app to the clinic’s records system through a FHIR API. Staff no longer had to enter the same appointment twice.
 
-- **Kernel-Level Security Project**  
-  Academic project in a controlled Linux environment focused on defensive security concepts and low-level system behavior.
+**Financial risk platform** · `Python` `JSON`  
+I co-authored the technical specification for a risk platform and wrote test checklists for duplicate events, API timeouts and low-confidence predictions.
 
-- **Fitness Centre Management Database (SQL)**  
-  Designed and implemented a relational database for a fitness centre management system, including ER modeling, schema design, normalization, SQL DDL/DML, and sample data. Built role-based functionality for members, trainers, and administrative staff, with features such as registration, scheduling, class management, billing, equipment maintenance, and dashboard support. Also worked with views, triggers, indexes, and constraints to improve data integrity and usability. :contentReference[oaicite:0]{index=0}
+**Insulin pump simulator** · `C++` `Qt`  
+I designed screens for a team project and helped model how the simulator handles alarms and safety lockouts.
 
-## Note
-Some academic and local projects are not fully public yet, but I’m happy to discuss them in more detail.
+---
+
+Open to junior software development roles in Canada. [Connect with me on LinkedIn →](https://www.linkedin.com/in/fawazfadeldev/)
